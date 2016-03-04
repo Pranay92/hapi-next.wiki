@@ -1,4 +1,8 @@
 
+**0.6.0**
+
+1. Added **series.parallel** for functions that can be invoked in parallel. However each function should either be resolved successfully or any of them should be rejected for the response to be sent back.
+
 **0.5.0** 
 
 1. Added support for boom error with PR for issue [#5](https://github.com/Pranay92/hapi-next/commit/7ab8a0aeb6f91cde99544f555cf59aa7b8ad3a99)
