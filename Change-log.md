@@ -1,3 +1,8 @@
+**0.7.0**
+
+1. Added **reply.finalize(data)** to break series chain in between. Available ONLY on **series.execute**
+
+2. Update test cases for more structure and organisation. 
 
 **0.6.0**
 
